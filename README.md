@@ -27,5 +27,5 @@ Git workflows, API interaction, and Markdown documentation
 
 ## Connect With Me
 
-- LinkedIn : <your-linkedin-url>
-- Email : <your-college-email>
+- LinkedIn : https://www.linkedin.com/in/vandana-kumari-616627333/
+- Email : vandanakumari8336@gmail.com
